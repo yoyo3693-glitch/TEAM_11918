@@ -1,0 +1,6 @@
+data/
+work/
+runs/
+.venv*/
+__pycache__/
+/submission_v5.json
